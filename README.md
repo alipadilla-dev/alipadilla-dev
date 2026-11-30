@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Ali Padilla Hernández 👋
 
-<!--
-**alipadilla-dev/alipadilla-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Systems and Computer Engineering student in Peru.
 
-Here are some ideas to get you started:
+I'm interested in software development, databases, and building useful solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Right now
+- Learning web development and SQL and NoSQL databases
+- Building projects for my portfolio
+
+## 🛠️ Technologies
+- **Languages:** Python, Java, JavaScript
+- **Web:** HTML, CSS
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+## 📫 Contact
+- LinkedIn: [linkedin.com/in/alipadilla-](https://linkedin.com/in/alipadilla-)
+
+⭐ Open to pre-professional internships and collaborative projects.
